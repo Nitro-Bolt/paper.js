@@ -15,9 +15,8 @@
 // files directly through load.js / Prepro.js during development.
 
 // The paper.js version.
-// NOTE: Adjust value here before calling `gulp publish`, which then updates and
-// publishes the various JSON package files automatically.
-var version = '0.13.1';
+// Keep this in sync with package.json for both build and browser-load mode.
+var version = '0.13.3';
 
 // If this file is loaded in the browser, we're in load.js mode.
 var load = typeof window === 'object';

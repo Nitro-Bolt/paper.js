@@ -1,6 +1,6 @@
 {
   "name": "@nitro-bolt/paper",
-  "version": "0.13.2",
+  "version": "0.13.3",
   "packageManager": "pnpm@10.33.0",
   "description": "NitroBolt's Paper.js fork",
   "license": "MIT",
@@ -15,8 +15,8 @@
     "Jonathan Puckey <jonathan@puckey.studio> (http://studiomoniker.com)"
   ],
   "main": "dist/paper-full.js",
-  "types": "dist/paper.d.ts",
   "scripts": {
+    "prepack": "gulp dist",
     "build": "gulp build",
     "dist": "gulp dist",
     "jshint": "gulp jshint",
